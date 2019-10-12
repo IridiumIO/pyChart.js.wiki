@@ -1,0 +1,1 @@
+Code Examples for different types of charts can be found in the sidebar
